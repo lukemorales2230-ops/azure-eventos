@@ -1,0 +1,47 @@
+{
+  "launcher": {
+    "version": "15.1",
+    "url": ""
+  },
+  "events": [
+    {
+      "id": "minecraft-extremo-3",
+      "studio": "Azure Studio",
+      "tipo": "Serie",
+      "titulo": "Minecraft Extremo 3",
+      "oculto": false,
+      "codigo": "",
+      "version": "1.21.1",
+      "loader": "Fabric",
+      "server": "Mce3Azure.aternos.me:14974",
+      "inicio": "",
+      "mods": [
+        "https://mediafilez.forgecdn.net/files/8504/112/mcextremo3-1.0.4.jar",
+        "https://mediafilez.forgecdn.net/files/9938/989/geckolib-fabric-1.21.1-4.9.6.jar",
+        "https://mediafilez.forgecdn.net/files/10048/168/ProtectedArea-fabric-1.21.1-1.1.1.jar",
+        "https://mediafilez.forgecdn.net/files/10034/317/fabric-api-0.116.19-1.21.1.jar",
+        "https://mediafilez.forgecdn.net/files/5830/452/worldedit-mod-7.3.8.jar",
+        "https://mediafilez.forgecdn.net/files/9452/441/simple-warp-tpa-home-back-1.21.1-1.3.jar",
+        "https://mediafilez.forgecdn.net/files/9562/923/invsee-fabric-1.21.1-1.2.3.jar",
+        "https://cdn.modrinth.com/data/ghrZDhGW/versions/kAkxUqbJ/skinrestorer-2.11.1%2B1.21-forge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=forge",
+        "https://mediafilez.forgecdn.net/files/9975/267/vanish-1.6.17-1.21.1.jar",
+        "https://mediafilez.forgecdn.net/files/8330/364/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+        "https://mediafilez.forgecdn.net/files/9650/380/ftb-library-fabric-2101.1.40.jar",
+        "https://mediafilez.forgecdn.net/files/9434/82/ftb-teams-fabric-2101.1.12.jar",
+        "https://mediafilez.forgecdn.net/files/9594/477/ftb-chunks-fabric-2101.1.24.jar",
+        "https://mediafilez.forgecdn.net/files/9650/380/ftb-library-fabric-2101.1.40.jar",
+        "https://mediafilez.forgecdn.net/files/9608/862/architectury-13.0.12-fabric.jar",
+        "https://mediafilez.forgecdn.net/files/5654/228/LuckPerms-Fabric-5.4.140.jar",
+        "https://mediafilez.forgecdn.net/files/8442/865/ftb-essentials-fabric-2101.1.10.jar",
+        "https://cdn.modrinth.com/data/N4z36VBo/versions/7chK5Kak/pvptoggle-1.4.0%2B1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=fabric",
+        "https://mediafilez.forgecdn.net/files/9525/446/plasmovoice-fabric-1.21.1-2.2.0-beta.3.jar",
+        "https://mediafilez.forgecdn.net/files/9527/936/mezz_config-1.21.1-fabric-0.7.1.jar",
+        "https://mediafilez.forgecdn.net/files/9882/341/jei-1.21.1-fabric-19.76.1.484.jar",
+        "https://mediafilez.forgecdn.net/files/6979/956/gamingbarns-morphs-v1.12-data.jar"
+      ],
+      "banner": "banners/minecraft-extremo-3.jpg",
+      "show_ip": false,
+      "cerrado": false
+    }
+  ]
+}
